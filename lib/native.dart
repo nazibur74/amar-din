@@ -20,7 +20,7 @@ class NativeError implements Exception {
         'off' => 'This is not available. Use your password.',
         'cancelled' => 'Cancelled.',
         'damaged' => 'This file is damaged.',
-        'notbackup' => 'That is not a NEXORA backup.',
+        'notbackup' => 'That is not an Amar Din backup.',
         'backup' => 'The backup failed. Check the backup folder.',
         'permission' => 'Allow location, then tap again.',
         'nolocation' => 'The phone has no location yet. Choose a city instead.',
@@ -30,7 +30,7 @@ class NativeError implements Exception {
 }
 
 class Native {
-  static const _channel = MethodChannel('nexora/native');
+  static const _channel = MethodChannel('amardin/native');
 
   /// True while a file picker or phone setting covers the app, so coming
   /// back from it does not lock the app.
