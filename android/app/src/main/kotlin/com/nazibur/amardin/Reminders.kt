@@ -1,4 +1,4 @@
-package com.nazibur.nexora
+package com.nazibur.amardin
 
 import android.app.AlarmManager
 import android.app.Notification
@@ -58,7 +58,7 @@ object Reminders {
         val list = JSONArray(store(c).getString("events", "[]"))
         list.put(
             JSONObject().put("t", System.currentTimeMillis() + 10_000).put("id", 99)
-                .put("title", Vault.say(c, "NEXORA test reminder", "NEXORA পরীক্ষামূলক রিমাইন্ডার"))
+                .put("title", Vault.say(c, "Amar Din test reminder", "Amar Din পরীক্ষামূলক রিমাইন্ডার"))
                 .put("body", Vault.say(c, "Reminders work on this phone.", "এই ফোনে রিমাইন্ডার কাজ করছে।"))
         )
         store(c).edit().putString("events", list.toString()).commit()
@@ -130,7 +130,7 @@ object Reminders {
             id,
             Notification.Builder(c, CHANNEL)
                 .setSmallIcon(R.drawable.ic_notify)
-                .setContentTitle(if (hide) Vault.say(c, "NEXORA reminder", "NEXORA রিমাইন্ডার") else title)
+                .setContentTitle(if (hide) Vault.say(c, "Amar Din reminder", "Amar Din রিমাইন্ডার") else title)
                 .setContentText(text)
                 .setStyle(Notification.BigTextStyle().bigText(text))
                 .setContentIntent(open)
