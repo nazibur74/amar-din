@@ -1,4 +1,4 @@
-package com.nazibur.nexora
+package com.nazibur.amardin
 
 import android.Manifest
 import android.app.Notification
