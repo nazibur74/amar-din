@@ -27,7 +27,7 @@ jobs:
       # Adds the standard Android build files. Files already here are kept.
       - name: Fill in the Android project
         run: |
-          flutter create --platforms=android --org com.nazibur --project-name nexora .
+          flutter create --platforms=android --org com.nazibur --project-name amardin .
           sed -i 's/flutter\.minSdkVersion/26/' android/app/build.gradle*
           grep -n 'minSdk.*26' android/app/build.gradle*
 
@@ -42,19 +42,19 @@ jobs:
       - name: Prepare the signing key
         run: |
           mkdir -p signing "$HOME/.android"
-          if [ ! -f signing/nexora.keystore ]; then
-            keytool -genkeypair -keystore signing/nexora.keystore \
+          if [ ! -f signing/amardin.keystore ]; then
+            keytool -genkeypair -keystore signing/amardin.keystore \
               -alias androiddebugkey -storepass android -keypass android \
-              -keyalg RSA -keysize 2048 -validity 10950 -dname "CN=NEXORA"
+              -keyalg RSA -keysize 2048 -validity 10950 -dname "CN=Amar Din"
           fi
-          cp signing/nexora.keystore "$HOME/.android/debug.keystore"
+          cp signing/amardin.keystore "$HOME/.android/debug.keystore"
 
       - name: Build
         run: flutter build apk --release
 
       - uses: actions/upload-artifact@v4
         with:
-          name: nexora-apk
+          name: amardin-apk
           path: build/app/outputs/flutter-apk/app-release.apk
 
       - name: Keep the signing key for the next version
@@ -65,7 +65,7 @@ jobs:
             echo "::warning::This repository is public, so the signing key was not saved. Make it private, or you will have to uninstall the app before each update."
             exit 0
           fi
-          git add signing/nexora.keystore
+          git add signing/amardin.keystore
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
