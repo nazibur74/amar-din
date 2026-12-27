@@ -24,7 +24,7 @@
         android:name="${applicationName}"
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
-        android:label="NEXORA">
+        android:label="Amar Din">
 
         <activity
             android:name=".MainActivity"
