@@ -146,7 +146,7 @@ Future<void> runChecks() async {
   }
   if (h['battery'] != true) {
     out.add(Check('Battery', Status.warning,
-        'The phone may stop steps and reminders. Set NEXORA to unrestricted.',
+        'The phone may stop steps and reminders. Set Amar Din to unrestricted.',
         'Open', _batterySettings));
   } else {
     out.add(Check('Battery', Status.healthy, 'Background work is allowed.'));
@@ -162,7 +162,7 @@ Future<void> runChecks() async {
       ? Check('Security', Status.healthy, 'Encrypted, with password and auto-lock.')
       : Check('Security', Status.warning, 'Your recovery code is not saved.',
           'Make a new one', security));
-  out.add(Check('Sync', Status.notSet, 'NEXORA works offline on this phone only.'));
+  out.add(Check('Sync', Status.notSet, 'Amar Din works offline on this phone only.'));
 
   lastCheck = now;
   systemChecks.value = out;
