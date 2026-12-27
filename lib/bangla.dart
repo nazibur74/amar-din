@@ -164,8 +164,8 @@ final bangla = <String, String>{
   'I have saved it': 'লিখে রেখেছি',
   'Copied. Paste it somewhere safe.': 'কপি হয়েছে। নিরাপদ জায়গায় পেস্ট করে রাখুন।',
   'Allow two things': 'দুটি অনুমতি দিন',
-  'Physical activity lets NEXORA count your steps. Notifications let it remind you about water, prayers and workouts.':
-      'শারীরিক কার্যকলাপের অনুমতি দিলে NEXORA আপনার কদম গুনতে পারে। নোটিফিকেশনের অনুমতি দিলে পানি, নামাজ ও ব্যায়ামের কথা মনে করিয়ে দিতে পারে।',
+  'Physical activity lets Amar Din count your steps. Notifications let it remind you about water, prayers and workouts.':
+      'শারীরিক কার্যকলাপের অনুমতি দিলে Amar Din আপনার কদম গুনতে পারে। নোটিফিকেশনের অনুমতি দিলে পানি, নামাজ ও ব্যায়ামের কথা মনে করিয়ে দিতে পারে।',
   'Allow and start': 'অনুমতি দিয়ে শুরু করুন',
   'Next, open Money and tap each account to set its balance.':
       'এরপর টাকা পাতায় গিয়ে প্রতিটি অ্যাকাউন্টে চাপ দিয়ে ব্যালেন্স ঠিক করুন।',
@@ -197,7 +197,7 @@ final bangla = <String, String>{
   'This is not available. Use your password.': 'এটি এখন চলবে না। পাসওয়ার্ড ব্যবহার করুন।',
   'Cancelled.': 'বাতিল হয়েছে।',
   'This file is damaged.': 'ফাইলটি নষ্ট।',
-  'That is not a NEXORA backup.': 'এটি NEXORA ব্যাকআপ নয়।',
+  'That is not an Amar Din backup.': 'এটি Amar Din ব্যাকআপ নয়।',
   'The backup failed. Check the backup folder.': 'ব্যাকআপ হয়নি। ব্যাকআপ ফোল্ডার দেখুন।',
   'Allow location, then tap again.': 'লোকেশনের অনুমতি দিয়ে আবার চাপ দিন।',
   'The phone has no location yet. Choose a city instead.': 'ফোন এখনো লোকেশন পায়নি। একটি শহর বেছে নিন।',
@@ -259,8 +259,8 @@ final bangla = <String, String>{
   'Developed by': 'ডেভেলপ করেছেন',
   '© 2026 Nazibur Rahman. All rights reserved.': '© ২০২৬ Nazibur Rahman। সর্বস্বত্ব সংরক্ষিত।',
   'Open-source licences': 'ওপেন সোর্স লাইসেন্স',
-  'Your records are encrypted and stay on this phone. NEXORA does not use the internet and sends nothing to anyone. Step counts and upcoming reminders are kept outside the encrypted records, so they work while the app is locked.':
-      'আপনার তথ্য এনক্রিপ্ট করা এবং এই ফোনেই থাকে। NEXORA ইন্টারনেট ব্যবহার করে না, কাউকে কিছু পাঠায় না। কদমের হিসাব ও আসন্ন রিমাইন্ডার এনক্রিপ্ট করা তথ্যের বাইরে রাখা হয়, যাতে অ্যাপ লক থাকলেও সেগুলো কাজ করে।',
+  'Your records are encrypted and stay on this phone. Amar Din does not use the internet and sends nothing to anyone. Step counts and upcoming reminders are kept outside the encrypted records, so they work while the app is locked.':
+      'আপনার তথ্য এনক্রিপ্ট করা এবং এই ফোনেই থাকে। Amar Din ইন্টারনেট ব্যবহার করে না, কাউকে কিছু পাঠায় না। কদমের হিসাব ও আসন্ন রিমাইন্ডার এনক্রিপ্ট করা তথ্যের বাইরে রাখা হয়, যাতে অ্যাপ লক থাকলেও সেগুলো কাজ করে।',
   'Save and restore': 'সেভ করুন ও ফিরিয়ে আনুন',
   'Restore deleted records': 'মুছে ফেলা তথ্য ফিরিয়ে আনুন',
   'Find and repair problems': 'সমস্যা খুঁজে ঠিক করুন',
@@ -821,15 +821,15 @@ final bangla = <String, String>{
   'No reading yet. Walk a few steps.': 'এখনো হিসাব আসেনি। কয়েক কদম হাঁটুন।',
   'No reading for a day. Steps may be missing.': 'এক দিন ধরে হিসাব আসেনি। কিছু কদম বাদ পড়তে পারে।',
   'Last reading {0}.': 'শেষ হিসাব {0}।',
-  'The phone may stop steps and reminders. Set NEXORA to unrestricted.':
-      'ফোন কদম গোনা ও রিমাইন্ডার বন্ধ করে দিতে পারে। NEXORA কে "Unrestricted" করে দিন।',
+  'The phone may stop steps and reminders. Set Amar Din to unrestricted.':
+      'ফোন কদম গোনা ও রিমাইন্ডার বন্ধ করে দিতে পারে। Amar Din কে "Unrestricted" করে দিন।',
   'Background work is allowed.': 'ব্যাকগ্রাউন্ডে চলার অনুমতি আছে।',
   'Only {0} free on this phone.': 'ফোনে মাত্র {0} খালি আছে।',
   '{0} free.': '{0} খালি।',
   'Encrypted, with password and auto-lock.': 'এনক্রিপ্ট করা, সাথে পাসওয়ার্ড ও অটো-লক।',
   'Your recovery code is not saved.': 'আপনার রিকভারি কোড লিখে রাখা হয়নি।',
   'Make a new one': 'নতুন তৈরি করুন',
-  'NEXORA works offline on this phone only.': 'NEXORA শুধু এই ফোনে অফলাইনে চলে।',
+  'Amar Din works offline on this phone only.': 'Amar Din শুধু এই ফোনে অফলাইনে চলে।',
   'Check records': 'তথ্য পরীক্ষা',
   'No problems found': 'কোনো সমস্যা নেই',
   'Transactions, balances, prayers, water, steps and sleep were checked.':
