@@ -1,101 +1,121 @@
+<p align="center">
+  <img src="assets/logo.png" alt="NEXORA logo" width="120">
+</p>
+
 # NEXORA
+### Private Money, Health and Namaz Tracker for Android
 
-A private money, health and namaz app for Android 8 and newer. It works offline, and your records are encrypted on the phone.
+**NEXORA** is a personal tracking app built with **Flutter** and **Kotlin**. It brings your daily spending, health habits and prayers together in one app, in **English and Bangla**.
 
-Developed by Nazibur Rahman. © 2026 Nazibur Rahman. All rights reserved.
+It works fully offline. Your records are encrypted and stay on your phone, with no online account and no cloud server.
 
-## 1. Put it on GitHub
+---
 
-GitHub builds the app for you, so you install nothing on your PC.
+## ✨ Key Features
 
-1. Sign in at https://github.com (make a free account if you have none).
-2. Click **+** (top right), then **New repository**. Name it `nexora`, choose **Private**, and click **Create repository**.
-3. On the next page, click **uploading an existing file**.
-4. Open the `nexora` folder on your PC. Select **everything inside it**, not the folder itself, and drag it onto the page. The `.github` folder must be included.
-5. Click **Commit changes**.
+### 💰 Money
+- Track income, expenses and transfers, including transfer fees.
+- Ready-made accounts for bKash, Nagad, Rocket, Cash, Bank and Savings, and you can add your own.
+- Set a monthly budget, category limits and savings goals.
+- Keep track of money you lent or borrowed, with repayments.
+- Manage monthly bills with a reminder 2 days before the due date.
+- See weekly, monthly and yearly reports by category.
+- Compare each account with its real balance and correct any difference.
+- Get alerts for high spending, large expenses and negative balances.
 
-Choose **Private**, because the key that signs your app is saved in the repository. Anyone who has that key can make a fake update of your app.
+### 🏃 Health
+- Count steps with the phone's sensor or Health Connect, or enter them by hand.
+- Log water with one tap and follow your daily goal.
+- Set daily goals for your own exercises.
+- Record sleep and weight, and see how they change.
+- See a 7-day recovery summary based on training, rest and sleep.
 
-If you already use Git, you can push instead. Run these inside the `nexora` folder, with your own user name in the address:
+### 🕌 Namaz and Fasting
+- Prayer times calculated offline for 10 cities in Bangladesh or your own location.
+- Five calculation methods, with Hanafi or standard Asr.
+- Adjust the times to match your mosque, or enter your own timetable.
+- Mark each prayer as prayed, jamaat, qaza, missed or excused.
+- Track Tahajjud, Ishraq, Duha, Witr and Tarawih.
+- See prayer streaks and insights over time.
+- Keep a Ramadan and nafl fasting record with sehri and iftar times.
 
-```powershell
-git init -b main
-```
+### 🔔 Smart Reminders
+- Reminders for water, workouts, walking, prayers, sehri, iftar and bills.
+- Water reminders stay quiet during fasting hours.
+- Reminders work even when the app is closed.
+- Private mode hides what a reminder is about.
 
-```powershell
-git add .
-```
+### 🔐 Privacy and Security
+- Every record is encrypted with AES-256.
+- Unlock with a password, fingerprint or face, or a quick PIN.
+- A recovery code helps if you forget your password.
+- Auto-lock, hidden amounts and screenshot blocking.
 
-```powershell
-git commit -m "NEXORA 1.0.0"
-```
+### 💾 Your Data
+- Automatic daily encrypted backups, with restore.
+- Export to Excel, PDF or CSV.
+- Search all your records.
+- Restore deleted records from the bin for 30 days.
+- See a history of every change.
 
-```powershell
-git remote add origin https://github.com/YOUR-NAME/nexora.git
-```
+---
 
-```powershell
-git push -u origin main
-```
+## 📱 Everyday Use
 
-## 2. Get the APK
+| Screen | What you can do |
+|---|---|
+| **Home** | See your balance, next prayer, steps, water and workouts at a glance |
+| **Money** | Add income or spending, move money and check reports |
+| **Health** | Log water, workouts, sleep and weight |
+| **Namaz** | Mark prayers, follow your streak and track fasting |
+| **Profile** | Change language, theme, security, reminders and backups |
 
-1. Open the **Actions** tab. A run called **Build APK** starts by itself. Wait for the green tick.
-2. Click the run, scroll to **Artifacts**, and download **nexora-apk**. It is a zip file with `app-release.apk` inside.
+NEXORA also has light and dark themes, a built-in calculator, and a System Health page that shows if anything needs attention.
 
-If the run has a red cross, click it, open the red step, copy the last 50 lines and send them to Claude.
+---
 
-If there is no run at all, the `.github` folder was not uploaded. Click **Add file > Create new file**, type `.github/workflows/build-apk.yml` as the name, paste in that file from your PC, and commit.
+## 📋 Requirements
 
-## 3. Install it
+| Feature | Needs |
+|---|---|
+| NEXORA app | Android 8.0 or newer |
+| Automatic step counting | A phone with a step sensor |
+| Health Connect steps | Android 14 or newer |
+| Fingerprint or face unlock | Android 10 or newer, with a supported sensor |
 
-1. Send `app-release.apk` to your phone and tap it.
-2. If Android asks, allow installing from this source. Play Protect may warn you, because the app is not from the Play Store.
-3. In the phone's **Settings > Apps > NEXORA > Battery**, choose **Unrestricted**. On Xiaomi, Redmi, Oppo, Vivo and Realme, also turn on **Autostart**. Without this, the phone may stop steps and reminders.
+---
 
-## 4. First use
+## 🛠️ Technologies Used
 
-1. Enter your name and a password of 8 or more characters.
-2. **Write down the recovery code and keep it away from the phone.** If you lose both the password and this code, nobody can open your records.
-3. Allow physical activity (steps) and notifications (reminders).
-4. **Money:** tap each account and choose **Set the opening balance**.
-5. **Profile > Backup:** choose a folder outside the app. Backups kept only inside the app are lost when it is uninstalled.
-6. **Profile > Prayer times:** choose your city and compare the times with your mosque.
-7. **Namaz > Fasting:** correct the first day of Ramadan when the moon is seen. 9 February 2027 is only the expected date.
-8. **Profile > Reminders > Check that reminders work:** send a test reminder.
+| Technology | Purpose |
+|---|---|
+| Flutter and Dart | App interface and logic |
+| Kotlin | Android features such as steps, reminders and security |
+| SQLite | Local storage for encrypted records |
+| Android Keystore | Protects PIN and fingerprint unlock |
+| Health Connect | Optional step source |
+| GitHub Actions | Automatic testing and APK builds |
 
-## 5. Update the app
+---
 
-1. Open **Profile > Backup** and tap **Back up now**.
-2. In `pubspec.yaml`, raise the version, for example from `1.0.0+1` to `1.0.1+2`. The number after `+` must go up each time. Write the same version in `lib/developer.dart`.
-3. Upload the changed files to GitHub, wait for the build, and install the new APK over the old one. Your records stay.
+## 📌 Good to Know
 
-Do not delete `signing/nexora.keystore` from the repository. Without it, the phone refuses the update and you have to uninstall the app first.
+- The step counter shows a small ongoing notification, which Android requires.
+- Open the app at least once a month, because reminders are planned 30 days ahead.
+- Compare prayer times with your local mosque.
+- Exported files are not encrypted, but backups are.
+- Health tips are general guidance, not medical advice.
 
-## Good to know
+---
 
-- The step counter needs a small notification that stays on the screen. Android requires it.
-- Open the app at least once a month. Reminders are planned 30 days ahead each time.
-- Health Connect needs Android 14 or newer.
-- Files from **Export** are not encrypted. Backups are.
-- Switch between English and Bangla on the login screen or in **Profile > Language**. To improve a Bangla wording, edit `lib/bangla.dart`.
+## 👨‍💻 Author
 
-## Build on a PC instead
+**Md. Nazibur Rahman**
 
-This needs Git, Flutter and Android Studio (https://docs.flutter.dev/get-started/install) and at least 8 GB RAM. Run in the `nexora` folder:
+- GitHub: [nazibur74](https://github.com/nazibur74)
 
-```powershell
-flutter create --platforms=android --org com.nazibur --project-name nexora .
-```
+© 2026 Nazibur Rahman. All rights reserved.
 
-Open `android\app\build.gradle.kts`, change `flutter.minSdkVersion` to `26`, then run:
+---
 
-```powershell
-flutter test
-```
-
-```powershell
-flutter build apk --release
-```
-
-The app is at `build\app\outputs\flutter-apk\app-release.apk`. It is signed with your PC's own key, so it cannot be installed over a version built by GitHub.
+⭐ If you find this project useful, consider giving the repository a star.
