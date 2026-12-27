@@ -1,4 +1,4 @@
-package com.nazibur.nexora
+package com.nazibur.amardin
 
 import android.graphics.Paint
 import android.graphics.Typeface
@@ -108,7 +108,7 @@ object Exporter {
             do {
                 number++
                 val page = doc.startPage(PdfDocument.PageInfo.Builder(wide, high, number).create())
-                page.canvas.drawText("NEXORA: ${t.name}", margin, margin + 8, title)
+                page.canvas.drawText("Amar Din: ${t.name}", margin, margin + 8, title)
                 var y = margin + 32
                 fun draw(row: List<String>, paint: Paint) {
                     row.forEachIndexed { i, s ->
