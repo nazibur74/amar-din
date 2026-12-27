@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512" role="img" aria-label="Amar Din logo">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="18" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A2870"/><stop offset=".5" stop-color="#15163F"/><stop offset="1" stop-color="#090B1E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="34" y1="26" x2="74" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF8E3"/><stop offset=".45" stop-color="#F4D58A"/><stop offset="1" stop-color="#C9943A"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <g transform="translate(54 54) scale(1.2) translate(-54 -53)">
+    <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="6.5" d="M34,78L34,56C34,43 46,38 54,28C62,38 74,43 74,56L74,78"/>
+      <path stroke-width="5" d="M34,68L74,68"/>
+      <path stroke-width="2.8" d="M54,51.5L54,47M46,54.5L43.2,51M62,54.5L64.8,51"/>
+    </g>
+    <path fill="url(#gold)" d="M45,66.5A9,9 0 0 1 63,66.5z"/>
+  </g>
+</svg>
