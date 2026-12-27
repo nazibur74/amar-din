@@ -1,16 +1,16 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:nexora/bangla.dart';
-import 'package:nexora/checks.dart';
-import 'package:nexora/health.dart';
-import 'package:nexora/lang.dart';
-import 'package:nexora/money.dart';
-import 'package:nexora/namaz.dart';
-import 'package:nexora/prayer_times.dart';
-import 'package:nexora/reminders.dart';
-import 'package:nexora/store.dart';
-import 'package:nexora/util.dart';
+import 'package:amardin/bangla.dart';
+import 'package:amardin/checks.dart';
+import 'package:amardin/health.dart';
+import 'package:amardin/lang.dart';
+import 'package:amardin/money.dart';
+import 'package:amardin/namaz.dart';
+import 'package:amardin/prayer_times.dart';
+import 'package:amardin/reminders.dart';
+import 'package:amardin/store.dart';
+import 'package:amardin/util.dart';
 
 /// Stands in for the encrypted database.
 class FakeVault {
