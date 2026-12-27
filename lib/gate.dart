@@ -261,7 +261,7 @@ class _SetupPageState extends State<SetupPage> {
         )
       : _GateLayout(
           'Allow two things',
-          'Physical activity lets NEXORA count your steps. Notifications let '
+          'Physical activity lets Amar Din count your steps. Notifications let '
               'it remind you about water, prayers and workouts.',
           [
             FilledButton(
