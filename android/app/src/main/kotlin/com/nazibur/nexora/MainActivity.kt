@@ -290,7 +290,7 @@ class MainActivity : FlutterActivity() {
                     override fun onAuthenticationSucceeded(r: BiometricPrompt.AuthenticationResult) {
                         if (answered) return
                         answered = true
-                        work(result) { then(r.cryptoObject.cipher) }
+                        work(result) { then(r.cryptoObject.cipher!!) }
                     }
 
                     override fun onAuthenticationError(code: Int, message: CharSequence?) {
