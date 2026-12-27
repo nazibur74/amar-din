@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/logo.png" alt="NEXORA logo" width="120">
+  <img src="assets/logo.svg" alt="Amar Din logo" width="120">
 </p>
 
-# NEXORA
+# Amar Din
 ### Private Money, Health and Namaz Tracker for Android
 
-**NEXORA** is a personal tracking app built with **Flutter** and **Kotlin**. It brings your daily spending, health habits and prayers together in one app, in **English and Bangla**.
+**Amar Din** is a personal tracking app built with **Flutter** and **Kotlin**. It brings your daily spending, health habits and prayers together in one app, in **English and Bangla**.
 
 It works fully offline. Your records are encrypted and stay on your phone, with no online account and no cloud server.
 
@@ -70,7 +70,7 @@ It works fully offline. Your records are encrypted and stay on your phone, with 
 | **Namaz** | Mark prayers, follow your streak and track fasting |
 | **Profile** | Change language, theme, security, reminders and backups |
 
-NEXORA also has light and dark themes, a built-in calculator, and a System Health page that shows if anything needs attention.
+Amar Din also has light and dark themes, a built-in calculator, and a System Health page that shows if anything needs attention.
 
 ---
 
@@ -78,7 +78,7 @@ NEXORA also has light and dark themes, a built-in calculator, and a System Healt
 
 | Feature | Needs |
 |---|---|
-| NEXORA app | Android 8.0 or newer |
+| Amar Din app | Android 8.0 or newer |
 | Automatic step counting | A phone with a step sensor |
 | Health Connect steps | Android 14 or newer |
 | Fingerprint or face unlock | Android 10 or newer, with a supported sensor |
