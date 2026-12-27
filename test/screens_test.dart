@@ -4,22 +4,22 @@ library;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:nexora/backup_page.dart';
-import 'package:nexora/calculator_page.dart';
-import 'package:nexora/gate.dart';
-import 'package:nexora/health_page.dart';
-import 'package:nexora/history_page.dart';
-import 'package:nexora/lang.dart';
-import 'package:nexora/main.dart';
-import 'package:nexora/money.dart';
-import 'package:nexora/money_page.dart';
-import 'package:nexora/namaz.dart';
-import 'package:nexora/namaz_page.dart';
-import 'package:nexora/profile_page.dart';
-import 'package:nexora/session.dart';
-import 'package:nexora/store.dart';
-import 'package:nexora/system_health.dart';
-import 'package:nexora/theme.dart';
+import 'package:amardin/backup_page.dart';
+import 'package:amardin/calculator_page.dart';
+import 'package:amardin/gate.dart';
+import 'package:amardin/health_page.dart';
+import 'package:amardin/history_page.dart';
+import 'package:amardin/lang.dart';
+import 'package:amardin/main.dart';
+import 'package:amardin/money.dart';
+import 'package:amardin/money_page.dart';
+import 'package:amardin/namaz.dart';
+import 'package:amardin/namaz_page.dart';
+import 'package:amardin/profile_page.dart';
+import 'package:amardin/session.dart';
+import 'package:amardin/store.dart';
+import 'package:amardin/system_health.dart';
+import 'package:amardin/theme.dart';
 
 void main() {
   void prepare(WidgetTester tester) {
@@ -28,7 +28,7 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
-        const MethodChannel('nexora/native'),
+        const MethodChannel('amardin/native'),
         (call) async => call.method == 'save' ? true : null);
 
     store.load([], 0);
@@ -79,7 +79,7 @@ void main() {
       session
         ..theme = theme
         ..stage = Stage.open;
-      await tester.pumpWidget(const NexoraApp());
+      await tester.pumpWidget(const AmarDinApp());
       for (final tab in ['Money', 'Health', 'Namaz', 'Profile', 'Home']) {
         await tester.tap(find.descendant(
             of: find.byType(NavigationBar), matching: find.text(tab)));
@@ -100,7 +100,7 @@ void main() {
 
   screenTest('the language changes in Profile', (tester) async {
     session.stage = Stage.open;
-    await tester.pumpWidget(const NexoraApp());
+    await tester.pumpWidget(const AmarDinApp());
     await tester.tap(find.descendant(
         of: find.byType(NavigationBar), matching: find.text('Profile')));
     await tester.pump(const Duration(seconds: 1));
