@@ -3,6 +3,7 @@ library;
 
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math' show pi;
 
 import 'package:flutter/material.dart';
 
@@ -146,14 +147,69 @@ class Logo extends StatelessWidget {
   final double size;
 
   @override
-  Widget build(BuildContext context) => ClipRRect(
-        borderRadius: BorderRadius.circular(size / 4),
-        child: Image.asset('assets/logo.png',
-            width: size,
-            height: size,
-            fit: BoxFit.contain,
-            semanticLabel: 'NEXORA'),
+  Widget build(BuildContext context) => Semantics(
+        label: appName,
+        image: true,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(size / 4),
+          child:
+              CustomPaint(size: Size.square(size), painter: const _LogoPainter()),
+        ),
       );
+}
+
+/// An arch shaped like an A, with the sun rising in it ("din" means day).
+/// The same drawing is in assets/logo.svg and the launcher icon.
+class _LogoPainter extends CustomPainter {
+  const _LogoPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    const box = Rect.fromLTWH(0, 0, 108, 108);
+    canvas.scale(size.width / 108);
+    canvas.drawRect(
+        box,
+        Paint()
+          ..shader = const LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [Color(0xFF2A2870), Color(0xFF15163F), Color(0xFF090B1E)],
+          ).createShader(box));
+
+    canvas.translate(54, 54);
+    canvas.scale(1.2);
+    canvas.translate(-54, -53);
+    final gold = const LinearGradient(
+      begin: Alignment.topLeft,
+      end: Alignment.bottomRight,
+      colors: [Color(0xFFFFF8E3), Color(0xFFF4D58A), Color(0xFFC9943A)],
+      stops: [0, 0.45, 1],
+    ).createShader(const Rect.fromLTRB(34, 26, 74, 80));
+    Paint line(double width) => Paint()
+      ..shader = gold
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = width
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+
+    canvas.drawPath(
+        Path()
+          ..moveTo(34, 78)
+          ..lineTo(34, 56)
+          ..cubicTo(34, 43, 46, 38, 54, 28)
+          ..cubicTo(62, 38, 74, 43, 74, 56)
+          ..lineTo(74, 78),
+        line(6.5));
+    canvas.drawLine(const Offset(34, 68), const Offset(74, 68), line(5));
+    canvas.drawLine(const Offset(54, 51.5), const Offset(54, 47), line(2.8));
+    canvas.drawLine(const Offset(46, 54.5), const Offset(43.2, 51), line(2.8));
+    canvas.drawLine(const Offset(62, 54.5), const Offset(64.8, 51), line(2.8));
+    canvas.drawArc(const Rect.fromLTWH(45, 57.5, 18, 18), pi, pi, true,
+        Paint()..shader = gold);
+  }
+
+  @override
+  bool shouldRepaint(_LogoPainter oldDelegate) => false;
 }
 
 /// "Developed by Nazibur Rahman", with a link on the name.
