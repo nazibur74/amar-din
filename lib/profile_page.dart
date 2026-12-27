@@ -178,7 +178,7 @@ class AboutPage extends StatelessWidget {
           const SizedBox(height: 24),
 
           const Panel(title: 'Privacy', children: [
-            Txt('Your records are encrypted and stay on this phone. NEXORA '
+            Txt('Your records are encrypted and stay on this phone. Amar Din '
                 'does not use the internet and sends nothing to anyone. Step '
                 'counts and upcoming reminders are kept outside the encrypted '
                 'records, so they work while the app is locked.'),
@@ -538,7 +538,7 @@ class ExportPage extends StatelessWidget {
     try {
       final done = await Native.visit<String>('export', {
         'format': format,
-        'name': 'nexora-${dayKey(DateTime.now())}.$end',
+        'name': 'amardin-${dayKey(DateTime.now())}.$end',
         'tables': jsonEncode(exportTables(store)),
       });
       if (done != null && context.mounted) toast(context, 'Exported.');
