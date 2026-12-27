@@ -1,4 +1,4 @@
-package com.nazibur.nexora
+package com.nazibur.amardin
 
 import android.content.ContentValues
 import android.content.Context
@@ -33,11 +33,11 @@ class VaultError(val code: String, val wait: Long = 0) : Exception(code)
  * by the recovery code. A wrong password simply fails to unwrap it.
  */
 object Vault {
-    private const val FILE = "nexora.db"
+    private const val FILE = "amardin.db"
     private const val VERSION = 1
     private const val ROUNDS = 310_000
-    private const val PIN_KEY = "nexora_pin"
-    private const val BIO_KEY = "nexora_bio"
+    private const val PIN_KEY = "amardin_pin"
+    private const val BIO_KEY = "amardin_bio"
     private const val LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 
     private var dataKey: ByteArray? = null
