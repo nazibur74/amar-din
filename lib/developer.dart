@@ -1,7 +1,7 @@
 /// Shown on the login screens, at the bottom of Profile and in About.
 library;
 
-const appName = 'NEXORA';
+const appName = 'Amar Din';
 const appVersion = '1.0.0';
 
 const developerName = 'Nazibur Rahman';
