@@ -19,11 +19,11 @@ import 'ui.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   session.start();
-  runApp(const NexoraApp());
+  runApp(const AmarDinApp());
 }
 
-class NexoraApp extends StatelessWidget {
-  const NexoraApp({super.key});
+class AmarDinApp extends StatelessWidget {
+  const AmarDinApp({super.key});
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
@@ -37,7 +37,7 @@ class NexoraApp extends StatelessWidget {
             locale: Locale(lang),
             supportedLocales: const [Locale('en'), Locale('bn')],
             localizationsDelegates: GlobalMaterialLocalizations.delegates,
-            title: 'NEXORA',
+            title: 'Amar Din',
             debugShowCheckedModeBanner: false,
             theme: appTheme(Brightness.light),
             darkTheme: appTheme(Brightness.dark),
