@@ -1,4 +1,4 @@
-package com.nazibur.nexora
+package com.nazibur.amardin
 
 import android.app.AlarmManager
 import android.app.PendingIntent
@@ -52,7 +52,7 @@ object Backup {
             }
         }
         return JSONObject()
-            .put("app", "nexora")
+            .put("app", "amardin")
             .put("format", 1)
             .put("created", System.currentTimeMillis())
             .put("password", Vault.meta(c, "password"))
@@ -65,7 +65,8 @@ object Backup {
     private fun parse(text: String): Opened {
         try {
             val j = JSONObject(text)
-            if (j.getString("app") != "nexora") throw VaultError("notbackup")
+            // "nexora" was the old name of this app.
+            if (j.getString("app") !in setOf("amardin", "nexora")) throw VaultError("notbackup")
             val list = j.getJSONArray("rows")
             if (checksum(list) != j.getString("checksum")) throw VaultError("damaged")
             val rows = (0 until list.length()).map {
@@ -84,7 +85,7 @@ object Backup {
         try {
             if (!Vault.hasAccount(c)) return
             val text = build(c)
-            val name = "nexora-" + SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date()) + ".nexora"
+            val name = "amardin-" + SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date()) + ".amardin"
             val file = File(dir(c), name)
             file.writeText(text)
             parse(file.readText())
@@ -107,7 +108,7 @@ object Backup {
             prefs(c).edit().putString("error", why).putLong("errorAt", System.currentTimeMillis()).commit()
             Reminders.show(
                 c, 50,
-                Vault.say(c, "NEXORA backup failed", "NEXORA ব্যাকআপ হয়নি"),
+                Vault.say(c, "Amar Din backup failed", "Amar Din ব্যাকআপ হয়নি"),
                 Vault.say(c, "Open Profile > Backup to fix it.", "ঠিক করতে প্রোফাইল > ব্যাকআপ খুলুন।"),
                 false
             )
@@ -122,7 +123,7 @@ object Backup {
 
     fun list(c: Context): List<Item> {
         val out = ArrayList<Item>()
-        dir(c).listFiles()?.filter { it.name.endsWith(".nexora") }?.forEach {
+        dir(c).listFiles()?.filter { it.name.endsWith(".amardin") }?.forEach {
             out.add(Item(it.path, it.name, it.lastModified(), it.length(), false))
         }
         val folder = folder(c)
@@ -141,7 +142,7 @@ object Backup {
                     while (it.moveToNext()) {
                         val name = it.getString(1) ?: continue
                         // Only files this app made.
-                        if (!name.startsWith("nexora-") || !name.contains(".nexora")) continue
+                        if (!name.startsWith("amardin-") || !name.contains(".amardin")) continue
                         val uri = DocumentsContract.buildDocumentUriUsingTree(folder, it.getString(0))
                         out.add(Item(uri.toString(), name, it.getLong(2), it.getLong(3), true))
                     }
@@ -158,7 +159,7 @@ object Backup {
         for ((_, items) in list(c).groupBy { it.outside }) {
             val weeks = LinkedHashSet<String>()
             for (item in items.drop(7)) {
-                val day = item.name.removePrefix("nexora-").take(8)
+                val day = item.name.removePrefix("amardin-").take(8)
                 val date = SimpleDateFormat("yyyyMMdd", Locale.US).parse(day) ?: continue
                 val week = SimpleDateFormat("YYYY-ww", Locale.US).format(date)
                 if (weeks.size < 4 && weeks.add(week)) continue
