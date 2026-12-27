@@ -1,4 +1,4 @@
-package com.nazibur.nexora
+package com.nazibur.amardin
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -57,7 +57,7 @@ class MainActivity : FlutterActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "nexora/native")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "amardin/native")
             .setMethodCallHandler { call, result ->
                 try {
                     onCall(call, result)
@@ -279,7 +279,7 @@ class MainActivity : FlutterActivity() {
             answered = true
         }
         BiometricPrompt.Builder(this)
-            .setTitle(Vault.say(this, "Unlock NEXORA", "NEXORA খুলুন"))
+            .setTitle(Vault.say(this, "Unlock Amar Din", "Amar Din খুলুন"))
             .setNegativeButton(
                 Vault.say(this, "Use password", "পাসওয়ার্ড ব্যবহার করুন"), mainExecutor
             ) { _, _ -> cancel(null) }
